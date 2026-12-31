@@ -2,6 +2,26 @@
   <img src="./assets/header.svg" alt="Weston Rosch. Software, radio, aerospace. Building toward what comes next. Earth from the ISS, NASA." width="100%">
 </div>
 
+```text
+██╗    ██╗███████╗███████╗████████╗ ██████╗ ███╗   ██╗
+██║    ██║██╔════╝██╔════╝╚══██╔══╝██╔═══██╗████╗  ██║
+██║ █╗ ██║█████╗  ███████╗   ██║   ██║   ██║██╔██╗ ██║
+██║███╗██║██╔══╝  ╚════██║   ██║   ██║   ██║██║╚██╗██║
+╚███╔███╔╝███████╗███████║   ██║   ╚██████╔╝██║ ╚████║
+ ╚══╝╚══╝ ╚══════╝╚══════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═══╝
+██████╗  ██████╗ ███████╗ ██████╗██╗  ██╗
+██╔══██╗██╔═══██╗██╔════╝██╔════╝██║  ██║
+██████╔╝██║   ██║███████╗██║     ███████║
+██╔══██╗██║   ██║╚════██║██║     ██╔══██║
+██║  ██║╚██████╔╝███████║╚██████╗██║  ██║
+╚═╝  ╚═╝ ╚═════╝ ╚══════╝ ╚═════╝╚═╝  ╚═╝
+···· ···· ······ ······ ····· ···· ···· ··
+```
+
+<p align="center"><b>W E S T O N&nbsp;&nbsp;R O S C H</b></p>
+<p align="center"><i>Software · Radio · Aerospace · Machine Learning</i></p>
+<p align="center">— · — · — · — · — · — · — · — · — · — · —</p>
+
 I'm Weston, a 10th grader in San Francisco. I build software, mess with radios, and work on things that go up. Callsign KO6OGZ.
 
 <p align="center">
@@ -36,9 +56,9 @@ Free FCC ham radio exam prep for the Technician, General, and Extra question poo
 
 **Centauri Bloom**
 
-An open-source, community-driven project to train a small language model from scratch using volunteer compute. We're starting with reproducible training experiments and building toward collaborative model development.
+An open-source, community-driven project training small language models from random initialization on volunteer compute. Text 0.3 (98.4M) and Chat 0.3 are released with a browser chat demo; Text 0.4 (197.7M) is in pretraining at 65% of its 4B-token schedule.
 
-[Project page](https://westonrosch.com/projects/centauri-bloom/) · [Source and contributions](https://github.com/InterstellarNerd8760/centauri-bloom)
+[Project page](https://westonrosch.com/projects/centauri-bloom/) · [Source and contributions](https://github.com/Centauri-Bloom/centauri-bloom) · [Models on Hugging Face](https://huggingface.co/Centauri-Bloom) · [Try the chat demo](https://chat.westonrosch.com/)
 
 **Centauri Archive**
 
