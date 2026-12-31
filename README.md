@@ -1,43 +1,17 @@
 <div align="center">
-  <img src="./assets/header.svg" alt="Weston Rosch. Software, radio, aerospace. Building toward what comes next. Earth from the ISS, NASA." width="100%">
+  <img src="./assets/ascii/banner.svg" alt="WESTON ROSCH in block ASCII, white and sky blue on dark, with a dotted underline in sage." width="640">
 </div>
 
-```text
-██╗    ██╗███████╗███████╗████████╗ ██████╗ ███╗   ██╗
-██║    ██║██╔════╝██╔════╝╚══██╔══╝██╔═══██╗████╗  ██║
-██║ █╗ ██║█████╗  ███████╗   ██║   ██║   ██║██╔██╗ ██║
-██║███╗██║██╔══╝  ╚════██║   ██║   ██║   ██║██║╚██╗██║
-╚███╔███╔╝███████╗███████║   ██║   ╚██████╔╝██║ ╚████║
- ╚══╝╚══╝ ╚══════╝╚══════╝   ╚═╝    ╚═════╝ ╚═╝  ╚═══╝
-██████╗  ██████╗ ███████╗ ██████╗██╗  ██╗
-██╔══██╗██╔═══██╗██╔════╝██╔════╝██║  ██║
-██████╔╝██║   ██║███████╗██║     ███████║
-██╔══██╗██║   ██║╚════██║██║     ██╔══██║
-██║  ██║╚██████╔╝███████║╚██████╗██║  ██║
-╚═╝  ╚═╝ ╚═════╝ ╚══════╝ ╚═════╝╚═╝  ╚═╝
-···· ···· ······ ······ ····· ···· ···· ··
-```
-
-<p align="center"><b>W E S T O N&nbsp;&nbsp;R O S C H</b></p>
 <p align="center"><i>Software · Radio · Aerospace · Machine Learning</i></p>
-<p align="center">— · — · — · — · — · — · — · — · — · — · —</p>
+<p align="center">— · — · — · — · — · — · — · — · — · —</p>
 
 I'm Weston, a 10th grader in San Francisco. I build software, mess with radios, and work on things that go up. Callsign KO6OGZ.
 
-<p align="center">
-  <a href="https://westonrosch.com"><img src="./assets/chip-website.svg" alt="Website" height="36"></a>
-  &nbsp;
-  <a href="https://x.com/rosch_weston"><img src="./assets/chip-x.svg" alt="X" height="36"></a>
-  &nbsp;
-  <a href="https://github.com/InterstellarNerd8760"><img src="./assets/chip-github.svg" alt="GitHub" height="36"></a>
-</p>
-
 <div align="center">
-  <img src="./assets/section-work.svg" alt="Work. Things I've made real." width="100%">
+  <img src="./assets/ascii/section-work.svg" alt="WORK · things I've made real." width="640">
 </div>
 
-<a href="https://moon.westonrosch.com"><img src="./assets/rail-lunar.svg" alt="Lunar Atlas, NASA Space Apps 2026" width="100%"></a>
-<a href="https://moon.westonrosch.com"><img src="./assets/lunar-atlas.webp" alt="Lunar Atlas, a 3D Moon explorer showing the south pole, landing sites, and the app's controls" width="100%"></a>
+<a href="https://moon.westonrosch.com"><img src="./assets/ascii/rail-lunar.svg" alt="LUNAR ATLAS · NASA Space Apps 2026" width="640"></a>
 
 **Lunar Atlas**
 
@@ -45,8 +19,7 @@ A 3D Moon I built for the NASA Space Apps Challenge 2026. You can visit landing 
 
 [Explore the atlas](https://moon.westonrosch.com) · [Source](https://github.com/InterstellarNerd8760/lunar-atlas)
 
-<a href="https://centauriacademy.app"><img src="./assets/rail-centauri.svg" alt="Centauri Academy, live" width="100%"></a>
-<a href="https://centauriacademy.app"><img src="./assets/centauri-academy.webp" alt="Centauri Academy homepage, free ham radio exam prep with a practice question" width="100%"></a>
+<a href="https://centauriacademy.app"><img src="./assets/ascii/rail-academy.svg" alt="CENTAURI ACADEMY · live · free FCC + GROL exam prep" width="640"></a>
 
 **Centauri Academy**
 
@@ -54,17 +27,23 @@ Free FCC ham radio exam prep for the Technician, General, and Extra question poo
 
 [centauriacademy.app](https://centauriacademy.app)
 
+<a href="https://westonrosch.com/projects/centauri-bloom/"><img src="./assets/ascii/rail-bloom.svg" alt="CENTAURI BLOOM · open-source language models" width="640"></a>
+
 **Centauri Bloom**
 
 An open-source, community-driven project training small language models from random initialization on volunteer compute. Text 0.3 (98.4M) and Chat 0.3 are released with a browser chat demo; Text 0.4 (197.7M) is in pretraining at 65% of its 4B-token schedule.
 
 [Project page](https://westonrosch.com/projects/centauri-bloom/) · [Source and contributions](https://github.com/Centauri-Bloom/centauri-bloom) · [Models on Hugging Face](https://huggingface.co/Centauri-Bloom) · [Try the chat demo](https://chat.westonrosch.com/)
 
+<a href="https://interstellarnerd8760.github.io/centauri-archive/"><img src="./assets/ascii/rail-archive.svg" alt="CENTAURI ARCHIVE · a record of Earth for interstellar carriage" width="640"></a>
+
 **Centauri Archive**
 
 An independent project developing a durable, self-describing record of Earth, life, and human civilization for potential interstellar carriage. The archive includes curated photographs, an encyclopedia, and experiments in decoding and error recovery.
 
 [Explore the archive](https://interstellarnerd8760.github.io/centauri-archive/) · [Source](https://github.com/InterstellarNerd8760/centauri-archive)
+
+<a href="https://westonrosch.com/projects/wall-e/"><img src="./assets/ascii/rail-walle.svg" alt="WALL-E1 · high-altitude balloon · launch spring 2027" width="640"></a>
 
 **WALL-E1**
 
@@ -79,7 +58,7 @@ A high-altitude balloon for my school's Space Club. Raspberry Pi Pico flight com
 </div>
 
 <div align="center">
-  <img src="./assets/footer.svg" alt="Build useful things here. Help build a future out there. KO6OGZ." width="100%">
+  <img src="./assets/ascii/footer.svg" alt="Build useful things here. Help build a future out there. KO6OGZ." width="640">
 </div>
 
 <p align="center">
